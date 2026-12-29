@@ -1,10 +1,10 @@
 # Football Player Stats System
 
-A runnable C# console example for the Team 18 OOP brief.
+An Object-Oriented Programming (OOP) C# (.NET) console application for tracking football teams, players, match statistics, player comparisons, and leaderboards.
 
-## Open it in Visual Studio
+## Open and run
 
-1. Extract the ZIP and open `FootballPlayerStatsSystem.csproj` in Visual Studio 2026 with the .NET 11 SDK.
+1. Clone the repository and open `FootballPlayerStatsSystem.csproj` in Visual Studio (or run `dotnet run` from the terminal) with the .NET 11 SDK.
 2. Press **Ctrl+F5** to start the program without debugging.
 3. Choose **1** to load two sample teams, four players, and their match records. Choose **2** to build a roster from scratch.
 
